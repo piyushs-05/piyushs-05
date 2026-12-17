@@ -1,18 +1,19 @@
-[![Piyush Singh | Backend and Android](./assets/braydon/banner.svg)](https://github.com/piyushs-05?tab=repositories)
+# Hey, I'm Piyush.
 
-[Projects](#-projects) · [Open source](https://github.com/openMF/mifos-mobile/pull/3094) · [GitHub activity](https://github.com/piyushs-05?tab=overview)
+I study CSE at JUET and build backend services and Android apps.
 
-Hey there 👋
+[![Animated double-slit experiment: the light fringes move as the slit separation changes.](./assets/diffraction-loop.gif)](https://github.com/piyushs-05/DiffractionVisualizer)
 
-I'm Piyush, a final-year CSE student at JUET. I like writing backend code and building Android apps I'd actually use. At Spark Cloud Studio I worked on pricing APIs for image and video models and wrote scripts to clean up unused AWS resources.
+<sub>Double-slit diffraction from my <a href="https://github.com/piyushs-05/DiffractionVisualizer">physics visualizer</a>. The loop changes the distance between the slits.</sub>
 
-## 🛠 Projects
+### What I'm building
 
-| Project | What I built |
-| --- | --- |
-| **DocBot** · private | I kept forgetting what I'd named my PDFs, so I built search that looks at what they say and shows the matching page. |
-| **[Querry](https://github.com/piyushs-05/on_device_android)** | Ask questions about PDFs and DOCX files on Android. Embeddings and search run on the phone. |
-| **[Vault](https://github.com/piyushs-05/Vault)** | A spending tracker I started after wondering where all those little UPI payments went. |
-| **[Diffraction Visualizer](https://github.com/piyushs-05/DiffractionVisualizer)** | Change the slit settings and watch the pattern change. Used by 400+ students in my university's physics department. |
+- **DocBot** (private) · Finds PDFs by what they say, not what I named them.
+- **[Querry](https://github.com/piyushs-05/on_device_android)** · PDF and DOCX Q&A on Android, with embeddings computed on-device.
+- **[Vault](https://github.com/piyushs-05/Vault)** · An Android spending tracker for all those tiny UPI payments.
 
-<sub>Layout based on <a href="https://github.com/braydoncoyer/braydoncoyer/blob/main/README.template.md">Braydon Coyer’s published template</a>. Banner by <a href="https://github.com/kyechan99/capsule-render">capsule-render</a>.</sub>
+Previously at **Spark Cloud Studio**, I built pricing APIs for image and video models and wrote AWS cleanup scripts.
+
+[Open-source work on Mifos](https://github.com/openMF/mifos-mobile/pull/3094) · [All repos](https://github.com/piyushs-05?tab=repositories)
+
+<sub>README layout inspired by <a href="https://github.com/braydoncoyer/braydoncoyer/blob/main/README.template.md">Braydon Coyer</a>.</sub>
