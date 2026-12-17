@@ -1,16 +1,35 @@
-![Animated terminal: Piyush Singh, backend and Android developer](./termfolio.svg)
+![Animated Termfolio header for Piyush Singh](./termfolio.svg)
 
-# Hi, I'm Piyush Singh
+# Piyush Singh
 
-I'm a final-year CSE student at JUET. I build backend services and Android apps, and I like making failure cases boring: offline access that still works, retries that don't duplicate results, and clear errors when a service is down. I'm open to junior backend roles.
+**Backend developer · Android engineer · B.Tech CSE '27, JUET**
 
-## What I'm building
+At Spark Cloud Studio, I built backend tooling for an AI media product and automated AWS maintenance. On Android, I build tools that keep useful work on the device, from document search to transaction tracking. I'm open to junior backend roles.
 
-| Project | What it does |
-| --- | --- |
-| **DocBot** · in development | An offline-first Android document finder. It combines keyword and semantic search, points to the page behind a match, and is being tested for interrupted uploads and reconnects. |
-| **[Vault](https://github.com/piyushs-05/Vault)** · prototype | A local-first Android finance tracker with a Room ledger, spending breakdowns, and CSV import. Detected transactions go through review before they enter the ledger. |
-| **[Querry](https://github.com/piyushs-05/on_device_android)** | On-device document Q&A for PDF and DOCX. It chunks text, embeds it with MiniLM via ONNX, and retrieves relevant passages from ObjectBox. |
-| **[Diffraction Visualizer](https://github.com/piyushs-05/DiffractionVisualizer)** | An interactive physics tool for exploring single-, double-, and N-slit diffraction in real time. |
+## Production experience
 
-**Tools I use:** TypeScript, NestJS, Python, Kotlin, Jetpack Compose, SQL, Docker, and AWS.
+**Software Developer Intern · Spark Cloud Studio · Mar–Nov 2026**
+
+- Built backend services for pricing image and video generation models, integrating REST APIs with cloud infrastructure.
+- Wrote Python automation for AWS monitoring, unused Docker image cleanup, and resource tagging. Maintained infrastructure with Ansible.
+- Shipped features for a NestJS admin portal and a Dockerized Flask status page for customer-facing uptime and performance reporting.
+
+## Selected projects
+
+### DocBot · offline-first document finder
+An Android app for finding documents by meaning rather than filename. Combines keyword and semantic ranking and surfaces a matching snippet with its PDF page. I'm testing how uploads and results recover when the phone disconnects, including saving the result locally before acknowledging it to the server. **In development; source is private.**
+
+### [Vault](https://github.com/piyushs-05/Vault) · personal finance on Android
+A Room-backed ledger with transfers, refunds, category breakdowns, and CSV import with duplicate warnings. In the debug build, SMS-assisted capture creates drafts for review instead of silently adding transactions. **Prototype.**
+
+### [Querry](https://github.com/piyushs-05/on_device_android) · on-device document Q&A
+PDF/DOCX ingestion → overlapping text chunks → MiniLM embeddings via ONNX → top‑K retrieval in ObjectBox. Supports local inference with a Gemini fallback. The linked repo includes a pipeline diagram and setup instructions.
+
+### [Diffraction Visualizer](https://github.com/piyushs-05/DiffractionVisualizer) · JUET Physics Department
+Built an interactive teaching tool used by **400+ students**. Changing wavelength, slit width, or screen distance redraws the single-, double-, and N-slit diffraction patterns in real time.
+
+## Open source
+
+- **[Mifos Mobile #3094](https://github.com/openMF/mifos-mobile/pull/3094):** proposed a Kotlin change for attachment file-size formatting and unique filenames. Linked for the code and review discussion, not as a merged contribution.
+
+**Tools:** TypeScript, NestJS, Python, Flask, Kotlin, Jetpack Compose, SQL, Docker, AWS, and Ansible.
