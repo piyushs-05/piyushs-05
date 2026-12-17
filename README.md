@@ -1,22 +1,18 @@
-<p align="center">
-  <img width="100%" src="./assets/het-layout/hero.svg" alt="Piyush Singh. Backend and Android. An animated isometric skyline.">
-</p>
+[![Piyush Singh | Backend and Android](./assets/braydon/banner.svg)](https://github.com/piyushs-05?tab=repositories)
 
-Hey, I'm Piyush. I'm finishing CSE at JUET and looking for a junior backend role.
+[Projects](#-projects) · [Open source](https://github.com/openMF/mifos-mobile/pull/3094) · [GitHub activity](https://github.com/piyushs-05?tab=overview)
 
-At Spark Cloud Studio, I worked on pricing APIs for image and video models, a Flask status page, and scripts that cleaned up unused AWS resources.
+Hey there 👋
 
-## Projects
+I'm Piyush, a final-year CSE student at JUET. I like writing backend code and building Android apps I'd actually use. At Spark Cloud Studio I worked on pricing APIs for image and video models and wrote scripts to clean up unused AWS resources.
 
-- **DocBot** (private) · I kept forgetting what I'd named my PDFs. DocBot searches what they say and shows the page it matched.
-- **[Querry](https://github.com/piyushs-05/on_device_android)** · Ask questions about a PDF or DOCX on Android. The embeddings and search run on the phone.
-- **[Vault](https://github.com/piyushs-05/Vault)** · An Android spending tracker I started after my little UPI payments stopped looking so little at the end of the month.
-- **[Diffraction Visualizer](https://github.com/piyushs-05/DiffractionVisualizer)** · Change the slit settings and see the light pattern move. Used by 400+ students in my university's physics department.
+## 🛠 Projects
 
-<p align="center">
-  <img width="85%" src="./assets/het-layout/stack.svg" alt="Tools I use: Kotlin, Jetpack Compose, TypeScript, NestJS, Flask, Python, Docker, AWS, REST, SQL, Room, and ONNX.">
-</p>
+| Project | What I built |
+| --- | --- |
+| **DocBot** · private | I kept forgetting what I'd named my PDFs, so I built search that looks at what they say and shows the matching page. |
+| **[Querry](https://github.com/piyushs-05/on_device_android)** | Ask questions about PDFs and DOCX files on Android. Embeddings and search run on the phone. |
+| **[Vault](https://github.com/piyushs-05/Vault)** | A spending tracker I started after wondering where all those little UPI payments went. |
+| **[Diffraction Visualizer](https://github.com/piyushs-05/DiffractionVisualizer)** | Change the slit settings and watch the pattern change. Used by 400+ students in my university's physics department. |
 
-[Mifos Mobile contribution](https://github.com/openMF/mifos-mobile/pull/3094) · [All repositories](https://github.com/piyushs-05?tab=repositories)
-
-<sub>Animated artwork adapted from <a href="https://github.com/Het161/Het161">Het Patel's profile</a> under the <a href="./assets/het-layout/LICENSE">MIT License</a>.</sub>
+<sub>Layout based on <a href="https://github.com/braydoncoyer/braydoncoyer/blob/main/README.template.md">Braydon Coyer’s published template</a>. Banner by <a href="https://github.com/kyechan99/capsule-render">capsule-render</a>.</sub>
