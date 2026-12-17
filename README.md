@@ -2,13 +2,15 @@
   <img width="100%" src="./termfolio.svg" alt="Piyush Singh. Backend and Android developer. Open to junior backend roles.">
 </p>
 
-<p align="center"><b>B.Tech CSE ’27 · JUET · Open to junior backend roles</b></p>
+Hey, I’m Piyush. I’m finishing CSE at JUET and looking for my first full-time backend role.
+
+I started Vault after wondering where all those small UPI payments went. Right now I’m working on DocBot, so I can find a PDF even when I’ve forgotten what I named it.
 
 <p align="center">
   <img width="100%" src="./cards/impact.svg" alt="Spark Cloud Studio: AI pricing APIs and AWS automation. Diffraction Visualizer: 400+ students. Open source: Mifos Mobile PR #3094.">
 </p>
 
-## Selected work
+## A few things I’ve built
 
 <p align="center">
   <img width="400" src="./cards/docbot.svg" alt="DocBot. Offline document search with exact PDF page evidence. Private, in development.">
