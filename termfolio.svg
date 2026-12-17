@@ -1,12 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="238" viewBox="0 0 880 238" role="img" aria-labelledby="title">
   <title id="title">Piyush Singh — backend and Android developer</title>
-  <style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+  <style>.still{display:none}@media (prefers-reduced-motion: reduce){.motion{display:none}.still{display:inline}}</style>
   <rect x="1" y="1" width="878" height="236" rx="17" fill="#111822" stroke="#354353"/>
   <path d="M1 47h878" stroke="#354353"/>
   <circle cx="26" cy="24" r="5" fill="#ff8885"/><circle cx="45" cy="24" r="5" fill="#ffd47e"/><circle cx="64" cy="24" r="5" fill="#79deb2"/>
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
     <text x="90" y="29" fill="#adbcca" font-size="15">piyushs-05 / termfolio</text>
-    <text x="32" y="88" fill="#79deb2" font-size="18">$ whoami</text>
+    <text x="32" y="88" fill="#79deb2" font-size="18">$</text>
+    <defs>
+      <clipPath id="typed-command">
+        <rect x="55" y="66" width="120" height="30">
+          <animate attributeName="width" values="0;14;28;42;56;70;84;120"
+            calcMode="discrete" dur="0.9s" fill="freeze"/>
+        </rect>
+      </clipPath>
+    </defs>
+    <text class="motion" x="55" y="88" fill="#79deb2" font-size="18" clip-path="url(#typed-command)">whoami</text>
+    <text class="still" x="55" y="88" fill="#79deb2" font-size="18">whoami</text>
     <text x="32" y="136" fill="#f2f7fc" font-size="40" font-weight="700">Piyush Singh</text>
     <text x="34" y="171" fill="#c2d0df" font-size="19">Backend systems / Android / Offline-first</text>
     <text x="34" y="210" fill="#79deb2" font-size="17">$</text>

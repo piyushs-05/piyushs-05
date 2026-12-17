@@ -2,7 +2,7 @@
 
 # Hi, I'm Piyush Singh
 
-I'm a final-year CSE student at JUET. I build backend services and Android apps, and I like working on what happens when a request fails, a phone goes offline, or a job has to retry. I'm open to junior backend roles.
+I'm a final-year CSE student at JUET. I build backend services and Android apps, and I like making failure cases boring: offline access that still works, retries that don't duplicate results, and clear errors when a service is down. I'm open to junior backend roles.
 
 ## What I'm building
 
